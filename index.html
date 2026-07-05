@@ -3,15 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
   <title>Data & AI Learning Hub</title>
-  <meta name="description" content="Página principal de cursos, biografías y repositorios abiertos sobre Python, datos, automatización e IA." />
+  <meta name="description" content="Cursos, materiales y repositorios abiertos sobre Python, ciencia de datos, automatización e inteligencia artificial." />
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="styles.css" />
 </head>
 
 <body>
+
   <header class="navbar">
     <a class="nav-brand" href="index.html">
       <span class="logo">AI</span>
@@ -26,95 +30,143 @@
   </header>
 
   <main>
-    <section class="hero hero-home">
-      <div class="hero-content">
+
+    <!-- HERO VISUAL A ANCHO COMPLETO -->
+    <section class="home-visual-hero">
+
+      <div class="home-banner">
+        <img
+          src="assets/banner-home.jpg"
+          alt="Imagen principal del Data & AI Learning Hub"
+          class="home-banner-img"
+        >
+
+        <div class="home-bio-overlay">
+          <div class="hero-person left">
+            <img src="assets/sergi.jpeg" alt="Sergi Ramírez Mitjans">
+          </div>
+          <div class="hero-person right">
+            <img src="assets/andrea.jpeg" alt="Andrea Cardona">
+          </div>
+        </div>
+      </div>
+
+      <div class="home-hero-text">
         <div class="badge">Python · Datos · Automatización · Inteligencia Artificial</div>
-        <h1>Un hub moderno para centralizar cursos, docentes y repositorios abiertos.</h1>
+
+        <h1>Aprende. Experimenta. Construye.</h1>
+
         <p>
-          Accede a los materiales formativos, conoce al equipo docente y consulta los repositorios
-          abiertos de cada curso desde una única página preparada para GitHub Pages.
+          Una plataforma abierta con cursos, materiales y repositorios para desarrollar competencias
+          prácticas en ciencia de datos, automatización, programación profesional e ingeniería de IA.
         </p>
 
         <div class="hero-actions">
-          <a class="btn primary" href="cursos.html">Ver cursos</a>
-          <a class="btn secondary" href="biografias.html">Ver biografías</a>
+          <a class="btn primary" href="cursos.html">Explorar cursos</a>
+          <a class="btn secondary" href="biografias.html">Conocer al equipo</a>
         </div>
       </div>
 
-      <div class="hero-card">
-        <div class="glass-panel">
-          <div class="panel-row">
-            <span class="panel-icon">01</span>
-            <div>
-              <h3>Biografías</h3>
-              <p>Presentación profesional del equipo docente.</p>
-            </div>
-          </div>
-          <div class="panel-row">
-            <span class="panel-icon">02</span>
-            <div>
-              <h3>Cursos</h3>
-              <p>Programas formativos organizados por estudios.</p>
-            </div>
-          </div>
-          <div class="panel-row">
-            <span class="panel-icon">03</span>
-            <div>
-              <h3>Repositorios</h3>
-              <p>Acceso directo a materiales, notebooks y prácticas.</p>
-            </div>
-          </div>
-        </div>
-      </div>
     </section>
 
+    <!-- MÉTRICAS -->
     <section class="stats">
       <article>
-        <strong>3</strong>
-        <span>Cursos</span>
+        <strong>2</strong>
+        <span>Estudios</span>
       </article>
+
       <article>
         <strong>4</strong>
-        <span>Repositorios</span>
+        <span>Cursos abiertos</span>
       </article>
+
       <article>
-        <strong>2</strong>
-        <span>Páginas internas</span>
+        <strong>IA</strong>
+        <span>Aplicada</span>
       </article>
+
       <article>
-        <strong>Open</strong>
-        <span>GitHub Pages</span>
+        <strong>GitHub</strong>
+        <span>Materiales disponibles</span>
       </article>
     </section>
 
+    <!-- ACCESO PRINCIPAL -->
     <section class="section compact-section">
       <div class="section-heading">
-        <p class="eyebrow">Estructura recomendada</p>
-        <h2>Portada principal + páginas específicas</h2>
+        <p class="eyebrow">Aprendizaje aplicado</p>
+        <h2>Formación práctica en IA, datos y automatización</h2>
         <p>
-          Esta versión usa una home clara y dos páginas internas. Es la opción más profesional si el proyecto crecerá
-          con nuevos cursos, ediciones, docentes o materiales.
+          Explora programas formativos diseñados para aprender construyendo: desde programación profesional
+          y análisis de datos hasta automatización inteligente, agentes IA y desarrollo asistido por modelos generativos.
         </p>
       </div>
 
       <div class="route-grid">
-        <a class="route-card" href="biografias.html">
-          <span>Equipo docente</span>
-          <h3>Biografías</h3>
-          <p>Fichas profesionales con fotografía circular, rol, descripción y etiquetas de especialidad.</p>
-        </a>
-
         <a class="route-card" href="cursos.html">
           <span>Oferta formativa</span>
-          <h3>Cursos</h3>
-          <p>Bloque superior con estudios/logos y bloque inferior con tarjetas de cursos y repositorios.</p>
+          <h3>Explorar estudios y cursos</h3>
+          <p>
+            Consulta los estudios disponibles, accede al índice de cada curso y entra directamente
+            en sus repositorios abiertos.
+          </p>
+        </a>
+
+        <a class="route-card" href="biografias.html">
+          <span>Equipo docente</span>
+          <h3>Conocer al equipo</h3>
+          <p>
+            Descubre la trayectoria académica, investigadora y profesional de las personas responsables
+            del diseño de los materiales.
+          </p>
         </a>
       </div>
     </section>
+
+    <!-- QUÉ ENCONTRARÁS -->
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Qué encontrarás</p>
+        <h2>Materiales preparados para aprender, practicar y reutilizar</h2>
+        <p>
+          Cada curso reúne contenidos organizados, prácticas guiadas, notebooks, recursos técnicos
+          y enlaces a repositorios para facilitar el aprendizaje autónomo y la aplicación en proyectos reales.
+        </p>
+      </div>
+
+      <div class="course-grid">
+        <article class="course-card">
+          <span class="course-number">01</span>
+          <h3>Índices claros</h3>
+          <p>
+            Programas estructurados por módulos para entender rápidamente los objetivos y contenidos de cada curso.
+          </p>
+        </article>
+
+        <article class="course-card">
+          <span class="course-number">02</span>
+          <h3>Repositorios abiertos</h3>
+          <p>
+            Acceso directo a código, notebooks, prácticas, ejemplos y documentación técnica desde GitHub.
+          </p>
+        </article>
+
+        <article class="course-card">
+          <span class="course-number">03</span>
+          <h3>Enfoque profesional</h3>
+          <p>
+            Materiales orientados a casos reales de desarrollo, ciencia de datos, automatización e inteligencia artificial.
+          </p>
+        </article>
+      </div>
+    </section>
+
   </main>
 
   <footer>
     <p>© 2026 Data & AI Learning Hub · Materiales abiertos para formación tecnológica.</p>
   </footer>
+
 </body>
 </html>
